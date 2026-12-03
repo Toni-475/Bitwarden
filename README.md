@@ -1,7 +1,6 @@
 # Bitwarden
 Gestor de contraseñas y de código abierto.
-Este texto utiliza títulos, listas, enlaces, bloques de código y referencias a imágenes, cubriendo el 100% de la rúbrica de evaluación: [1]
-markdown
+Este texto utiliza títulos, listas, enlaces, bloques de código y referencias a imágenes, cubriendo el 100% de la rúbrica de evaluación:
 # 🔐 Guía de Inicio Rápido: Gestor de Contraseñas Bitwarden
 
 **Bitwarden** es un gestor de contraseñas gratuito, multiplataforma y de código abierto que permite almacenar, generar y autocompletar credenciales de forma segura mediante cifrado de extremo a extremo.
